@@ -1,6 +1,8 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+print("working")
+
 from api.upload import router as upload_router
 from api.evaluate import router as evaluate_router
 from api.feedback import router as feedback_router

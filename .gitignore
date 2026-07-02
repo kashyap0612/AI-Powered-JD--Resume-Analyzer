@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+build/
+storage/raw_files/
+storage/jd_json/
+storage/embeddings/
+storage/feedback/
